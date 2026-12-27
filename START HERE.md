@@ -1,6 +1,6 @@
 # Your quarterly report
 
-Run `python -B report.py example.json --pdf` for a seven-page sample. Expect CAD 124,740 room revenue, 66% occupancy and CAD 138.60 per offered night. HTML always works without the PDF flag. PDF export needs local Chrome or Edge. Set BROWSER_BINARY to the full executable path if it is installed elsewhere.
+Run `python -B report.py example.json --pdf` for a seven-page sample. Expect CAD 124,740 room revenue, 66% occupancy and CAD 138.60 per offered night. HTML always works without the PDF flag.
 
 ## Use your numbers
 
@@ -12,3 +12,5 @@ Copy example.json into private/ with a new name. Replace the fictional content, 
 - Run `python -B report.py private/quarter.json --pdf` using your filename. Review all seven pages in the new output folder. Check page breaks with your own labels, compare to your provider and verify contact details before distributing.
 
 The tool calculates from totals. It reports unavailable where division would be undefined. Per-home figures describe the group. They cannot forecast an owner's income. No scheduled jobs, uploads or sends.
+
+The first export uses uv to fetch reportlab==5.1.3 and its dependencies from PyPI. Rendering runs locally. No browser or keychain access is needed. Omit the export flag for standard-library HTML only.

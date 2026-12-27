@@ -18,3 +18,5 @@ For a one-time test without installing the update hook, extract the tagged sourc
 ## After installation
 
 From the installed folder run `uv run --no-project --python 3.13 python -B report.py example.json --pdf`. For HTML-only previews omit the PDF or PNG flag if present. Read START HERE.md before using real data.
+
+The first export uses uv to fetch reportlab==5.1.3 and its dependencies from PyPI. Rendering runs locally. No browser or keychain access is needed. Omit the export flag for standard-library HTML only.

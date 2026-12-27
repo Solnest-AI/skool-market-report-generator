@@ -1,7 +1,7 @@
 {
   "repo": "Solnest-AI/skool-market-report-generator",
   "slug": "market-report-generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "files": [
     {
       "path": ".gitignore",
@@ -9,15 +9,15 @@
     },
     {
       "path": "CHANGELOG.md",
-      "digest": "98566a28f14a197a832839e86510def68ef47af6b464ad10568b3a00b632ff73"
+      "digest": "ddcb91e50fff1e238d1e68228f1f6adb8933b5466c2e3a826e9f7d3fe38bc10f"
     },
     {
       "path": "CLAUDE.md",
-      "digest": "eac2e312aa2f2d95973ae5fea9c185e3e0f71e8831d0e654c3095fba6fb675d6"
+      "digest": "4644b032b26972fd1d0d8320a2df281518be6c55d38870ee5dc7e76f6495d5c1"
     },
     {
       "path": "README.md",
-      "digest": "5a31355db2968cfb4720844727706b42517c3f1616cbf7fa96d801574f97e0ea"
+      "digest": "36efad3f56d01214e4491e8191ead3b6570d6437fc36de02e40133fbb37c3da3"
     },
     {
       "path": "SKILL.md",
@@ -25,7 +25,7 @@
     },
     {
       "path": "START HERE.md",
-      "digest": "0fddbeedde6f2d0517fe936a63dfd26547de1e80c08ee573806afbf59f4ceeb1"
+      "digest": "bf977afb5c442aea50521a6ac92c9396a91212ea0e57ba968de4b976384d8eb6"
     },
     {
       "path": "UPDATE.md",
@@ -33,11 +33,11 @@
     },
     {
       "path": "VERSION",
-      "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+      "digest": "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066"
     },
     {
-      "path": "browser_export.py",
-      "digest": "b0605df87c3690b8a99fd9b75e11d0661bdb53828b4defcea435fa7a2fd452ed"
+      "path": "local_export.py",
+      "digest": "35556d78908c9ac9113bbcf77b6de600adb731b6e95e358708d4b1350a0fb88e"
     },
     {
       "path": "classroom.py",
@@ -53,7 +53,7 @@
     },
     {
       "path": "report.py",
-      "digest": "f2217c56ebe91a4185ca386916b1e7373eb528f82f04beffd0f980c3302c7251"
+      "digest": "77b6f1de1415c7b123a79c13534cb8c9cdfb63ba8e9a576fce39e475155ea3e1"
     },
     {
       "path": "scripts/solnest_autoupdate.py",

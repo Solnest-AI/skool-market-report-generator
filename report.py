@@ -1,6 +1,7 @@
 """Quarterly, like-for-like report. Revenue excludes tax and separate fees."""
 
 import argparse
+import subprocess
 import calendar
 import json
 import math
@@ -178,9 +179,26 @@ def render(d):
  </style>""" + "".join(pages)
 
 
-if __name__ == "__main__":
-    from browser_export import export
+def run_export(target):
+    subprocess.run(
+        [
+            "uv",
+            "run",
+            "--no-project",
+            "--python",
+            "3.13",
+            "--with",
+            "reportlab==5.1.3",
+            "python",
+            "-B",
+            str(Path(__file__).resolve().with_name("local_export.py")),
+            str(target),
+        ],
+        check=True,
+    )
 
+
+if __name__ == "__main__":
     os.umask(0o077)
     p = argparse.ArgumentParser()
     p.add_argument("file", type=Path)
@@ -193,4 +211,4 @@ if __name__ == "__main__":
     src.write_text(html, encoding="utf8")
     print(src)
     if a.pdf:
-        export(src, folder / "report.pdf")
+        run_export(src)
