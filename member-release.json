@@ -1,0 +1,67 @@
+{
+  "repo": "Solnest-AI/skool-market-report-generator",
+  "slug": "market-report-generator",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "digest": "8bfe0898b59a8c2904a3feaa80b8e7c1464f8ee6c61bd326669a5a7f0b9513ea"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "digest": "98566a28f14a197a832839e86510def68ef47af6b464ad10568b3a00b632ff73"
+    },
+    {
+      "path": "CLAUDE.md",
+      "digest": "eac2e312aa2f2d95973ae5fea9c185e3e0f71e8831d0e654c3095fba6fb675d6"
+    },
+    {
+      "path": "README.md",
+      "digest": "5a31355db2968cfb4720844727706b42517c3f1616cbf7fa96d801574f97e0ea"
+    },
+    {
+      "path": "SKILL.md",
+      "digest": "91827fb573948a2275ea8ab33c34658a4a5517a8bf0bfaa7f861184828a11e93"
+    },
+    {
+      "path": "START HERE.md",
+      "digest": "0fddbeedde6f2d0517fe936a63dfd26547de1e80c08ee573806afbf59f4ceeb1"
+    },
+    {
+      "path": "UPDATE.md",
+      "digest": "00b01564dab3db99bb1428e1e827fa1c6d6ecdf58b98bb0a751556ccfbd38750"
+    },
+    {
+      "path": "VERSION",
+      "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "browser_export.py",
+      "digest": "b0605df87c3690b8a99fd9b75e11d0661bdb53828b4defcea435fa7a2fd452ed"
+    },
+    {
+      "path": "classroom.py",
+      "digest": "713f0f5621658cbc2458549888830b38b75a8174892972544210f5f0c10da2fa"
+    },
+    {
+      "path": "example.json",
+      "digest": "3274765bc2b19b769cb8b2e2e9981d8334a3b86ab2187f9c271fe4a0a4ba5846"
+    },
+    {
+      "path": "practice.py",
+      "digest": "0c7de6d95f0f4cef36309553b6d81d6ed55c9e71d2c5068af5046954ad53aef4"
+    },
+    {
+      "path": "report.py",
+      "digest": "f2217c56ebe91a4185ca386916b1e7373eb528f82f04beffd0f980c3302c7251"
+    },
+    {
+      "path": "scripts/solnest_autoupdate.py",
+      "digest": "4dd30089ac3eb037b522eff2393e312f0eba1b2363bffc456edf8484c1c62466"
+    },
+    {
+      "path": "setup_member.py",
+      "digest": "801d9e20be68ec81d116384eba07ec7d0b229c4cfbf53963d68ef8041ed7a0c4"
+    }
+  ]
+}

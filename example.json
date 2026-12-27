@@ -1,0 +1,13 @@
+{
+ "brand":"Field Notes Rentals","contact":"Example only • Request a property review",
+ "market":"Lake Town","segment":"10 two-bedroom homes","homes":10,"currency":"CAD",
+ "source":"Fictional practice data. Same homes and room revenue basis in both periods.",
+ "year":2026,"quarter":1,
+ "months":[
+ {"month":1,"offered":310,"booked":186,"revenue":39060},
+ {"month":2,"offered":280,"booked":196,"revenue":41160},
+ {"month":3,"offered":310,"booked":212,"revenue":44520}],
+ "prior":{"offered":900,"booked":540,"revenue":108000},
+ "context":"Check local events and seasonal closures before interpreting demand.",
+ "next":"Which nights could the property actually sell during the same period?"
+}
